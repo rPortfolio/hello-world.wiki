@@ -1,1 +1,0 @@
-This is the first page created as a part of the course.
